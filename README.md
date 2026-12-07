@@ -6,6 +6,9 @@
 |---|---|---|---|
 | [IceMelt](https://github.com/pnikolaidis/icemelt): menu bar manager for macOS 26+ | `IceMelt.download`, `IceMelt.munki` | Vendor Sparkle feed, GitHub Releases | Team ID `VZGXGAK29Q` |
 | [Irrlicht](https://github.com/ingo-eichhorst/Irrlicht): Claude Code session lights in the macOS menu bar | `Irrlicht.download`, `Irrlicht.munki` | Vendor Sparkle feed, GitHub Releases | Team ID `93Y3GMJAMV` |
+| [Shottr](https://shottr.cc): screenshot tool with ruler, OCR and annotations | `Shottr.download`, `Shottr.munki` | Vendor website (`downloadUrl` in the page's structured data) | Team ID `2Y683PRQWN` |
+
+Shottr: the existing community recipe downloads the DMG without verifying its code signature, so this one adds `CodeSignatureVerifier`.
 
 ## Usage
 
